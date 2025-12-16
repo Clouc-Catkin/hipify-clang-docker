@@ -1,0 +1,21 @@
+.git
+.gitignore
+.github
+
+# Local builds
+build
+build/
+dist
+dist/
+
+# Docs artifacts
+**/_build
+
+# Editor/OS
+.vscode
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/

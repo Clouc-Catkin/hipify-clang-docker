@@ -25,6 +25,7 @@ THE SOFTWARE.
 #include <sstream>
 #include <iomanip>
 #include <cmath>
+#include <optional>
 #include "ArgParse.h"
 
 const char *counterNames[NUM_CONV_TYPES] = {
